@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purdue Level / Criticality Classifier — Sale Fish Marketing and Consulting</title>
+<meta name="description" content="A click-through tool that classifies an OT asset's Purdue level, criticality tier, and recommended IEC 62443 Security Level Target — feeding directly into asset inventory work.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="status-bar">
+  <div class="brand">
+    <span class="brand-dot"></span>
+    <div>
+      <div class="brand-title">Purdue Level / Criticality Classifier</div>
+      <div class="brand-text">Sale Fish Marketing and Consulting</div>
+    </div>
+  </div>
+</div>
+<div class="privacy-strip">
+  <span>&#128274; All data stays in your browser. Nothing is sent to a server.</span>
+  <span id="version-tag"></span>
+</div>
+
+<div class="app-shell">
+
+  <!-- ================= DASHBOARD ================= -->
+  <section id="screen-dashboard" class="screen active">
+    <div class="panel">
+      <div class="panel-header">
+        <div><span class="panel-eyebrow">Asset Inventory</span><h2>Classified Assets</h2></div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-secondary" id="btn-import-json">Import (.json)</button>
+          <button class="btn btn-secondary" id="btn-export-all-json">Export All (.json)</button>
+          <button class="btn btn-secondary" id="btn-export-csv">Export CSV</button>
+          <button class="btn btn-secondary" id="btn-export-report">Export Report (.doc)</button>
+          <button class="btn btn-primary" id="btn-new-asset">+ Classify New Asset</button>
+        </div>
+      </div>
+      <input type="file" id="file-import" accept=".json" style="display:none;">
+      <label class="field" style="max-width:320px; margin-bottom:14px;">Filter by name or description
+        <input type="text" id="input-dashboard-filter" placeholder="Type to filter...">
+      </label>
+      <div class="table-scroll">
+        <table class="data-table" id="dashboard-table">
+          <thead><tr><th>Asset</th><th>Purdue Level</th><th>Criticality Tier</th><th>SL-T</th><th>Safety-Relevant</th><th>Classified</th><th></th></tr></thead>
+          <tbody id="dashboard-table-body"></tbody>
+        </table>
+      </div>
+      <p id="dashboard-empty-note" style="color:var(--text-secondary); display:none;">No assets classified yet. Click "+ Classify New Asset" to begin.</p>
+    </div>
+
+    <div id="summary-metrics"></div>
+
+    <div class="note-box">
+      This tool produces a starting-point classification for asset inventory purposes. It does not replace a full IEC 62443-3-2 risk-based zone/conduit assessment for final Security Level Target assignment.
+    </div>
+  </section>
+
+  <!-- ================= INTAKE ================= -->
+  <section id="screen-intake" class="screen">
+    <div class="panel">
+      <div class="panel-header"><div><span class="panel-eyebrow">Asset</span><h2 id="intake-title">Asset Details</h2></div></div>
+      <div class="field-grid">
+        <label class="field">Asset Tag / Name
+          <input type="text" id="input-asset-name" placeholder="e.g., Line-3-PLC-04">
+        </label>
+        <label class="field">Make / Model
+          <input type="text" id="input-asset-makemodel" placeholder="e.g., Rockwell ControlLogix 5580">
+        </label>
+        <label class="field">Network Address
+          <input type="text" id="input-asset-network" placeholder="e.g., 10.20.3.44">
+        </label>
+        <label class="field">Functional Owner
+          <input type="text" id="input-asset-owner" placeholder="e.g., OT Engineering">
+        </label>
+      </div>
+      <label class="field" style="margin-top:16px;">Description / Location
+        <textarea id="input-asset-desc" rows="2" placeholder="What is this asset, and where is it located?"></textarea>
+      </label>
+    </div>
+
+    <div class="btn-row split">
+      <button class="btn btn-secondary" id="btn-intake-cancel">&larr; Cancel</button>
+      <button class="btn btn-primary" id="btn-intake-start">Begin Classification &rarr;</button>
+    </div>
+  </section>
+
+  <!-- ================= WORKSPACE ================= -->
+  <section id="screen-workspace" class="screen">
+    <div class="panel">
+      <div class="panel-header">
+        <div>
+          <h2 id="ws-title">Asset</h2>
+          <p id="ws-desc" style="color:var(--text-secondary); margin:4px 0 0 0;"></p>
+        </div>
+        <button class="btn btn-secondary" id="btn-back-to-dashboard">Dashboard</button>
+      </div>
+      <div id="workspace-container"></div>
+    </div>
+  </section>
+
+</div>
+
+<script src="data/decision-logic.js"></script>
+<script src="js/app.js"></script>
+<script src="js/export-doc.js"></script>
+</body>
+</html>
