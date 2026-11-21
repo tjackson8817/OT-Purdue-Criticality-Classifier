@@ -1,0 +1,28 @@
+# Zone rules exported from the Purdue Level / Criticality Classifier
+# 2026-11-21 · 12 asset(s) with an IP address (1 classified asset(s) skipped: no IP)
+# Paste into the OT Segmentation Checker's Zone rules box (lines starting with # are ignored).
+# Add subnet rules (e.g. 10.20.3.0/24 = L1 Line 3) for hosts not listed here.
+
+# SIS Safety Systems — recommended zone SL-T: SL 4
+10.30.1.12 = SIS Safety Systems   # Reactor-2-SIS-Controller
+10.30.1.20 = SIS Safety Systems   # Reactor-2-SIS-EWS
+
+# L1 Basic Control — recommended zone SL-T: SL 2
+10.20.3.44 = L1 Basic Control   # Line-3-Blending-PLC
+10.20.4.44 = L1 Basic Control   # Line-4-Blending-PLC
+10.20.5.44 = L1 Basic Control   # Line-5-Blending-PLC
+
+# L2 Area Supervisory — recommended zone SL-T: SL 3
+10.20.3.60 = L2 Area Supervisory   # Area3-HMI-Station
+10.20.3.70 = L2 Area Supervisory   # Packaging-EWS-01
+
+# L3 Site Operations — recommended zone SL-T: SL 2
+10.20.1.5 = L3 Site Operations   # Plant-Historian-01
+10.20.1.6 = L3 Site Operations   # OPC-UA-Server-01
+
+# DMZ Industrial DMZ — recommended zone SL-T: SL 3
+10.20.0.8 = DMZ Industrial DMZ   # DMZ-JumpHost-02
+10.20.0.10 = DMZ Industrial DMZ   # DMZ-Historian-Mirror
+
+# ENT Enterprise
+10.1.20.15 = ENT Enterprise   # Corporate-ERP

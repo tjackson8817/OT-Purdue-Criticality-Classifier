@@ -1,0 +1,5 @@
+Name,IP,Make/Model,Owner,Description
+Boiler-1-BMS-Controller,10.30.2.10,Honeywell Safety Manager,Safety Engineering,Burner management system for Boiler 1
+Cooling-Tower-VFD-02,10.20.6.21,ABB ACS880,OT Engineering,Cooling tower fan drive 2
+Utilities-HMI-01,10.20.6.60,Ignition Perspective,OT Engineering,Utilities area operator HMI
+Remote-Access-Gateway,10.20.0.5,Fortinet FortiGate 100F,Security/SOC,Vendor VPN termination in the Industrial DMZ

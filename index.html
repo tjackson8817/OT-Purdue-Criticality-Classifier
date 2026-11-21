@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Purdue Level / Criticality Classifier — Sale Fish Marketing and Consulting</title>
-<meta name="description" content="A click-through tool that classifies an OT asset's Purdue level, criticality tier, and recommended IEC 62443 Security Level Target — feeding directly into asset inventory work.">
+<meta name="description" content="A click-through tool that classifies an OT asset's Purdue level, criticality tier, and recommended IEC 62443 zone Security Level Target — feeding directly into asset inventory and segmentation work.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,14 +35,17 @@
       <div class="panel-header">
         <div><span class="panel-eyebrow">Asset Inventory</span><h2>Classified Assets</h2></div>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-secondary" id="btn-import-csv">Import Asset List (.csv)</button>
           <button class="btn btn-secondary" id="btn-import-json">Import (.json)</button>
           <button class="btn btn-secondary" id="btn-export-all-json">Export All (.json)</button>
           <button class="btn btn-secondary" id="btn-export-csv">Export CSV</button>
+          <button class="btn btn-secondary" id="btn-export-zones">Export Zone Rules</button>
           <button class="btn btn-secondary" id="btn-export-report">Export Report (.doc)</button>
           <button class="btn btn-primary" id="btn-new-asset">+ Classify New Asset</button>
         </div>
       </div>
       <input type="file" id="file-import" accept=".json" style="display:none;">
+      <input type="file" id="file-import-csv" accept=".csv,text/csv" style="display:none;">
       <label class="field" style="max-width:320px; margin-bottom:14px;">Filter by name or description
         <input type="text" id="input-dashboard-filter" placeholder="Type to filter...">
       </label>
@@ -58,7 +61,7 @@
     <div id="summary-metrics"></div>
 
     <div class="note-box">
-      This tool produces a starting-point classification for asset inventory purposes. It does not replace a full IEC 62443-3-2 risk-based zone/conduit assessment for final Security Level Target assignment.
+      This tool produces a starting-point classification for asset inventory purposes. It does not replace a full IEC 62443-3-2 risk-based zone/conduit assessment for final Security Level Target assignment. Part of the Sale Fish OT tools: import an asset list from <strong>OT Asset Inventory</strong>, and export zone rules to the <strong>OT Segmentation Checker</strong>.
     </div>
   </section>
 

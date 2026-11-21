@@ -1,0 +1,470 @@
+{
+  "assets": {
+    "asset_sample_00": {
+      "id": "asset_sample_00",
+      "name": "Tank-14-Level-Sensor",
+      "description": "High-level sensor, Tank 14 caustic storage vessel, overfill protection (hard-wired 4-20 mA to the SIS)",
+      "makeModel": "Rosemount 5300 Series",
+      "networkAddress": "",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:00:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "yes"
+          }
+        ],
+        "level": "0"
+      },
+      "isSafetyRelevant": true,
+      "criticalityTier": "1",
+      "externallyExposed": false,
+      "publicConsequence": true,
+      "slt": 4,
+      "sourceRole": ""
+    },
+    "asset_sample_01": {
+      "id": "asset_sample_01",
+      "name": "Reactor-2-SIS-Controller",
+      "description": "Safety Instrumented System controller for Reactor 2 high-pressure trip",
+      "makeModel": "Schneider Electric Triconex",
+      "networkAddress": "10.30.1.12",
+      "functionalOwner": "Safety Engineering",
+      "classifiedAt": "2026-11-20T15:01:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "yes"
+          }
+        ],
+        "level": "1"
+      },
+      "isSafetyRelevant": true,
+      "criticalityTier": "1",
+      "externallyExposed": false,
+      "publicConsequence": true,
+      "slt": 4,
+      "sourceRole": ""
+    },
+    "asset_sample_02": {
+      "id": "asset_sample_02",
+      "name": "Reactor-2-SIS-EWS",
+      "description": "SIS engineering workstation for the Reactor 2 Triconex (TriStation)",
+      "makeModel": "Dell Precision 3660 / TriStation 1131",
+      "networkAddress": "10.30.1.20",
+      "functionalOwner": "Safety Engineering",
+      "classifiedAt": "2026-11-20T15:02:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "yes"
+          }
+        ],
+        "level": "2"
+      },
+      "isSafetyRelevant": true,
+      "criticalityTier": "1",
+      "externallyExposed": false,
+      "publicConsequence": false,
+      "slt": 3,
+      "sourceRole": ""
+    },
+    "asset_sample_03": {
+      "id": "asset_sample_03",
+      "name": "Line-3-Blending-PLC",
+      "description": "Blending skid PLC, Line 3 packaging area",
+      "makeModel": "Rockwell ControlLogix 5580",
+      "networkAddress": "10.20.3.44",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:03:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "yes"
+          }
+        ],
+        "level": "1"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "2",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_04": {
+      "id": "asset_sample_04",
+      "name": "Line-4-Blending-PLC",
+      "description": "Blending skid PLC, Line 4 packaging area",
+      "makeModel": "Rockwell ControlLogix 5580",
+      "networkAddress": "10.20.4.44",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:04:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "yes"
+          }
+        ],
+        "level": "1"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "2",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_05": {
+      "id": "asset_sample_05",
+      "name": "Line-5-Blending-PLC",
+      "description": "Blending skid PLC, Line 5 packaging area",
+      "makeModel": "Rockwell ControlLogix 5580",
+      "networkAddress": "10.20.5.44",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:05:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "yes"
+          }
+        ],
+        "level": "1"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "2",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_06": {
+      "id": "asset_sample_06",
+      "name": "Area3-HMI-Station",
+      "description": "Local HMI, packaging area, connects via plant wireless network",
+      "makeModel": "AVEVA System Platform",
+      "networkAddress": "10.20.3.60",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:06:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "yes"
+          }
+        ],
+        "level": "2"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "2",
+      "externallyExposed": true,
+      "publicConsequence": null,
+      "slt": 3,
+      "sourceRole": ""
+    },
+    "asset_sample_07": {
+      "id": "asset_sample_07",
+      "name": "Packaging-EWS-01",
+      "description": "Engineering workstation for the packaging lines (Studio 5000)",
+      "makeModel": "Dell Precision 3660",
+      "networkAddress": "10.20.3.70",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:07:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "yes"
+          }
+        ],
+        "level": "2"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "2",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_08": {
+      "id": "asset_sample_08",
+      "name": "Plant-Historian-01",
+      "description": "Site-wide process historian",
+      "makeModel": "AVEVA Historian",
+      "networkAddress": "10.20.1.5",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:08:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q4_plantwide",
+            "question": "Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server?",
+            "answer": "yes"
+          }
+        ],
+        "level": "3"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "3",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_09": {
+      "id": "asset_sample_09",
+      "name": "OPC-UA-Server-01",
+      "description": "Site OPC UA server aggregating line data for the historian and MES",
+      "makeModel": "Kepware KEPServerEX",
+      "networkAddress": "10.20.1.6",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:09:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q4_plantwide",
+            "question": "Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server?",
+            "answer": "yes"
+          }
+        ],
+        "level": "3"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "3",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_10": {
+      "id": "asset_sample_10",
+      "name": "DMZ-JumpHost-02",
+      "description": "PAM jump host brokering vendor remote access into OT",
+      "makeModel": "CyberArk PAM Appliance",
+      "networkAddress": "10.20.0.8",
+      "functionalOwner": "Security/SOC",
+      "classifiedAt": "2026-11-20T15:10:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q4_plantwide",
+            "question": "Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q5_broker",
+            "question": "Does this asset broker or relay data between OT and business systems (patch relay, jump host, historian mirror, reverse proxy)?",
+            "answer": "yes"
+          }
+        ],
+        "level": "3.5"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "4",
+      "externallyExposed": true,
+      "publicConsequence": null,
+      "slt": 3,
+      "sourceRole": ""
+    },
+    "asset_sample_11": {
+      "id": "asset_sample_11",
+      "name": "DMZ-Historian-Mirror",
+      "description": "Read-only historian replica serving business users",
+      "makeModel": "AVEVA Historian (replica)",
+      "networkAddress": "10.20.0.10",
+      "functionalOwner": "OT Engineering",
+      "classifiedAt": "2026-11-20T15:11:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q4_plantwide",
+            "question": "Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q5_broker",
+            "question": "Does this asset broker or relay data between OT and business systems (patch relay, jump host, historian mirror, reverse proxy)?",
+            "answer": "yes"
+          }
+        ],
+        "level": "3.5"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "4",
+      "externallyExposed": false,
+      "publicConsequence": null,
+      "slt": 2,
+      "sourceRole": ""
+    },
+    "asset_sample_12": {
+      "id": "asset_sample_12",
+      "name": "Corporate-ERP",
+      "description": "Enterprise ERP, corporate network",
+      "makeModel": "SAP S/4HANA",
+      "networkAddress": "10.1.20.15",
+      "functionalOwner": "IT",
+      "classifiedAt": "2026-11-20T15:12:00.000Z",
+      "purdueTree": {
+        "path": [
+          {
+            "nodeId": "q1_senses",
+            "question": "Does this asset directly sense or actuate the physical process?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q2_controllogic",
+            "question": "Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q3_hmi",
+            "question": "Is this asset an HMI, SCADA server or engineering workstation serving a process area?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q4_plantwide",
+            "question": "Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server?",
+            "answer": "no"
+          },
+          {
+            "nodeId": "q5_broker",
+            "question": "Does this asset broker or relay data between OT and business systems (patch relay, jump host, historian mirror, reverse proxy)?",
+            "answer": "no"
+          }
+        ],
+        "level": "4/5"
+      },
+      "isSafetyRelevant": false,
+      "criticalityTier": "na",
+      "externallyExposed": null,
+      "publicConsequence": null,
+      "slt": null,
+      "sourceRole": ""
+    }
+  },
+  "activeId": null
+}

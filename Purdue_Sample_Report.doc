@@ -1,0 +1,421 @@
+﻿
+  <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+  <head><meta charset="utf-8"><title>Purdue Level Classification Report</title>
+  <!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View></w:WordDocument></xml><![endif]-->
+  <style>
+  body { font-family: Calibri, Arial, sans-serif; color: #1a1a1a; font-size: 11pt; }
+  h1 { color: #1F3864; font-size: 22pt; margin-bottom: 4pt; }
+  h2 { color: #1F3864; font-size: 15pt; margin-top: 22pt; border-bottom: 2pt solid #1F3864; padding-bottom: 4pt; }
+  .cover { text-align: center; margin-top: 90pt; }
+  .cover .company { font-size: 16pt; font-weight: bold; color: #1F3864; letter-spacing: 1pt; }
+  .cover .tagline { font-size: 11pt; color: #595959; font-style: italic; margin-bottom: 40pt; }
+  .cover .title { font-size: 24pt; font-weight: bold; color: #1F3864; }
+  table.report-table { border-collapse: collapse; width: 100%; margin: 8pt 0 14pt 0; }
+  table.report-table th { background: #1F3864; color: white; padding: 6pt 8pt; font-size: 8.5pt; text-align: left; }
+  table.report-table td { border: 1pt solid #cccccc; padding: 6pt 8pt; font-size: 8.5pt; }
+  .kpi-box { display: inline-block; border: 1pt solid #cccccc; padding: 8pt 14pt; margin: 4pt 8pt 4pt 0; text-align: center; }
+  .kpi-box .val { font-size: 16pt; font-weight: bold; color: #1F3864; }
+  .kpi-box .lbl { font-size: 8.5pt; color: #595959; text-transform: uppercase; }
+  .page-break { page-break-before: always; }
+  .note { font-size: 9.5pt; color: #595959; font-style: italic; }
+</style></head>
+  <body>
+    <div class="cover">
+      <div class="company">SALE FISH MARKETING AND CONSULTING</div>
+      <div class="tagline">OT Cybersecurity Practice</div>
+      <div class="title">Purdue Level / Criticality<br/>Classification Report</div>
+      <p style="margin-top:30pt; font-size:12pt;">13 Assets Classified</p>
+      <p style="font-size:11pt; color:#595959;">November 21, 2026</p>
+    </div>
+
+    <div class="page-break"></div>
+    <h1>Summary</h1>
+    <div style="margin:10pt 0 14pt 0;">
+      <div class="kpi-box"><div class="val">13</div><div class="lbl">Assets Classified</div></div>
+      <div class="kpi-box"><div class="val">3</div><div class="lbl">Tier 1 (Highest)</div></div>
+      <div class="kpi-box"><div class="val">SL2:7 SL3:3 SL4:2</div><div class="lbl">SL-T Distribution</div></div>
+    </div>
+    
+
+    <table class="report-table">
+      <tr><th>Asset</th><th>Description</th><th>Purdue Level</th><th>Criticality Tier</th><th>Zone SL-T</th><th>Safety-Relevant</th><th>Classified</th></tr>
+      
+    <tr>
+      <td>Tank-14-Level-Sensor</td>
+      <td>High-level sensor, Tank 14 caustic storage vessel, overfill protection (hard-wired 4-20 mA to the SIS)</td>
+      <td>Level 0 — Process</td>
+      <td>Tier 1 — Highest</td>
+      <td>SL 4</td>
+      <td>Yes</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Reactor-2-SIS-Controller</td>
+      <td>Safety Instrumented System controller for Reactor 2 high-pressure trip</td>
+      <td>Level 1 — Basic Control</td>
+      <td>Tier 1 — Highest</td>
+      <td>SL 4</td>
+      <td>Yes</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Reactor-2-SIS-EWS</td>
+      <td>SIS engineering workstation for the Reactor 2 Triconex (TriStation)</td>
+      <td>Level 2 — Area Supervisory Control</td>
+      <td>Tier 1 — Highest</td>
+      <td>SL 3</td>
+      <td>Yes</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Line-3-Blending-PLC</td>
+      <td>Blending skid PLC, Line 3 packaging area</td>
+      <td>Level 1 — Basic Control</td>
+      <td>Tier 2</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Line-4-Blending-PLC</td>
+      <td>Blending skid PLC, Line 4 packaging area</td>
+      <td>Level 1 — Basic Control</td>
+      <td>Tier 2</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Line-5-Blending-PLC</td>
+      <td>Blending skid PLC, Line 5 packaging area</td>
+      <td>Level 1 — Basic Control</td>
+      <td>Tier 2</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Area3-HMI-Station</td>
+      <td>Local HMI, packaging area, connects via plant wireless network</td>
+      <td>Level 2 — Area Supervisory Control</td>
+      <td>Tier 2</td>
+      <td>SL 3</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Packaging-EWS-01</td>
+      <td>Engineering workstation for the packaging lines (Studio 5000)</td>
+      <td>Level 2 — Area Supervisory Control</td>
+      <td>Tier 2</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>OPC-UA-Server-01</td>
+      <td>Site OPC UA server aggregating line data for the historian and MES</td>
+      <td>Level 3 — Site Operations</td>
+      <td>Tier 3</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Plant-Historian-01</td>
+      <td>Site-wide process historian</td>
+      <td>Level 3 — Site Operations</td>
+      <td>Tier 3</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>DMZ-Historian-Mirror</td>
+      <td>Read-only historian replica serving business users</td>
+      <td>Level 3.5 — Industrial DMZ</td>
+      <td>Tier 4</td>
+      <td>SL 2</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>DMZ-JumpHost-02</td>
+      <td>PAM jump host brokering vendor remote access into OT</td>
+      <td>Level 3.5 — Industrial DMZ</td>
+      <td>Tier 4</td>
+      <td>SL 3</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    <tr>
+      <td>Corporate-ERP</td>
+      <td>Enterprise ERP, corporate network</td>
+      <td>Level 4/5 — Site Business / Enterprise</td>
+      <td>Not OT-Tiered</td>
+      <td>N/A</td>
+      <td>No</td>
+      <td>11/20/2026</td>
+    </tr>
+    </table>
+
+    <h2>Suggested Zones</h2>
+    <p>IEC 62443-3-2 sets Security Level Targets for zones, not single devices. Grouping the assets by suggested zone, each zone's starting target is the highest target among its assets. These zone names match the OT Segmentation Checker, and <strong>Export Zone Rules</strong> produces the matching rule lines.</p>
+    <table class="report-table">
+      <tr><th>Suggested Zone</th><th>Assets</th><th>Tier 1 Assets</th><th>Recommended Zone SL-T</th></tr>
+      
+    <tr><td>SIS Safety Systems</td><td>3</td><td>3</td>
+    <td>SL 4</td></tr>
+    <tr><td>L1 Basic Control</td><td>3</td><td>0</td>
+    <td>SL 2</td></tr>
+    <tr><td>L2 Area Supervisory</td><td>2</td><td>0</td>
+    <td>SL 3</td></tr>
+    <tr><td>L3 Site Operations</td><td>2</td><td>0</td>
+    <td>SL 2</td></tr>
+    <tr><td>DMZ Industrial DMZ</td><td>2</td><td>0</td>
+    <td>SL 3</td></tr>
+    <tr><td>ENT Enterprise</td><td>1</td><td>0</td>
+    <td>N/A</td></tr>
+    </table>
+
+    
+    <div class="page-break"></div>
+    <h2>Tank-14-Level-Sensor</h2>
+    <p><strong>Description:</strong> High-level sensor, Tank 14 caustic storage vessel, overfill protection (hard-wired 4-20 mA to the SIS)</p>
+    <p><strong>Make/Model:</strong> Rosemount 5300 Series &nbsp; <strong>Network Address:</strong> — &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 0 — Process</td><td>Tier 1 — Highest</td>
+      <td>SL 4</td><td>Yes</td>
+      <td>SIS Safety Systems</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → YES</li>
+    <li>Externally exposed? → NO</li>
+    <li>Beyond-facility consequence potential? → YES</li>
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Reactor-2-SIS-Controller</h2>
+    <p><strong>Description:</strong> Safety Instrumented System controller for Reactor 2 high-pressure trip</p>
+    <p><strong>Make/Model:</strong> Schneider Electric Triconex &nbsp; <strong>Network Address:</strong> 10.30.1.12 &nbsp; <strong>Owner:</strong> Safety Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 1 — Basic Control</td><td>Tier 1 — Highest</td>
+      <td>SL 4</td><td>Yes</td>
+      <td>SIS Safety Systems</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → YES</li>
+    <li>Externally exposed? → NO</li>
+    <li>Beyond-facility consequence potential? → YES</li>
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Reactor-2-SIS-EWS</h2>
+    <p><strong>Description:</strong> SIS engineering workstation for the Reactor 2 Triconex (TriStation)</p>
+    <p><strong>Make/Model:</strong> Dell Precision 3660 / TriStation 1131 &nbsp; <strong>Network Address:</strong> 10.30.1.20 &nbsp; <strong>Owner:</strong> Safety Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 2 — Area Supervisory Control</td><td>Tier 1 — Highest</td>
+      <td>SL 3</td><td>Yes</td>
+      <td>SIS Safety Systems</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → YES</li>
+    <li>Externally exposed? → NO</li>
+    <li>Beyond-facility consequence potential? → NO</li>
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Line-3-Blending-PLC</h2>
+    <p><strong>Description:</strong> Blending skid PLC, Line 3 packaging area</p>
+    <p><strong>Make/Model:</strong> Rockwell ControlLogix 5580 &nbsp; <strong>Network Address:</strong> 10.20.3.44 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 1 — Basic Control</td><td>Tier 2</td>
+      <td>SL 2</td><td>No</td>
+      <td>L1 Basic Control</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Line-4-Blending-PLC</h2>
+    <p><strong>Description:</strong> Blending skid PLC, Line 4 packaging area</p>
+    <p><strong>Make/Model:</strong> Rockwell ControlLogix 5580 &nbsp; <strong>Network Address:</strong> 10.20.4.44 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 1 — Basic Control</td><td>Tier 2</td>
+      <td>SL 2</td><td>No</td>
+      <td>L1 Basic Control</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Line-5-Blending-PLC</h2>
+    <p><strong>Description:</strong> Blending skid PLC, Line 5 packaging area</p>
+    <p><strong>Make/Model:</strong> Rockwell ControlLogix 5580 &nbsp; <strong>Network Address:</strong> 10.20.5.44 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 1 — Basic Control</td><td>Tier 2</td>
+      <td>SL 2</td><td>No</td>
+      <td>L1 Basic Control</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Area3-HMI-Station</h2>
+    <p><strong>Description:</strong> Local HMI, packaging area, connects via plant wireless network</p>
+    <p><strong>Make/Model:</strong> AVEVA System Platform &nbsp; <strong>Network Address:</strong> 10.20.3.60 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 2 — Area Supervisory Control</td><td>Tier 2</td>
+      <td>SL 3</td><td>No</td>
+      <td>L2 Area Supervisory</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → YES</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Packaging-EWS-01</h2>
+    <p><strong>Description:</strong> Engineering workstation for the packaging lines (Studio 5000)</p>
+    <p><strong>Make/Model:</strong> Dell Precision 3660 &nbsp; <strong>Network Address:</strong> 10.20.3.70 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 2 — Area Supervisory Control</td><td>Tier 2</td>
+      <td>SL 2</td><td>No</td>
+      <td>L2 Area Supervisory</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>OPC-UA-Server-01</h2>
+    <p><strong>Description:</strong> Site OPC UA server aggregating line data for the historian and MES</p>
+    <p><strong>Make/Model:</strong> Kepware KEPServerEX &nbsp; <strong>Network Address:</strong> 10.20.1.6 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 3 — Site Operations</td><td>Tier 3</td>
+      <td>SL 2</td><td>No</td>
+      <td>L3 Site Operations</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → NO</li><li>Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Plant-Historian-01</h2>
+    <p><strong>Description:</strong> Site-wide process historian</p>
+    <p><strong>Make/Model:</strong> AVEVA Historian &nbsp; <strong>Network Address:</strong> 10.20.1.5 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 3 — Site Operations</td><td>Tier 3</td>
+      <td>SL 2</td><td>No</td>
+      <td>L3 Site Operations</td></tr>
+    </table>
+    <p class="note">References: Section 1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → NO</li><li>Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>DMZ-Historian-Mirror</h2>
+    <p><strong>Description:</strong> Read-only historian replica serving business users</p>
+    <p><strong>Make/Model:</strong> AVEVA Historian (replica) &nbsp; <strong>Network Address:</strong> 10.20.0.10 &nbsp; <strong>Owner:</strong> OT Engineering</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 3.5 — Industrial DMZ</td><td>Tier 4</td>
+      <td>SL 2</td><td>No</td>
+      <td>DMZ Industrial DMZ</td></tr>
+    </table>
+    <p class="note">References: Section 1.1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → NO</li><li>Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server? → NO</li><li>Does this asset broker or relay data between OT and business systems (patch relay, jump host, historian mirror, reverse proxy)? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → NO</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>DMZ-JumpHost-02</h2>
+    <p><strong>Description:</strong> PAM jump host brokering vendor remote access into OT</p>
+    <p><strong>Make/Model:</strong> CyberArk PAM Appliance &nbsp; <strong>Network Address:</strong> 10.20.0.8 &nbsp; <strong>Owner:</strong> Security/SOC</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 3.5 — Industrial DMZ</td><td>Tier 4</td>
+      <td>SL 3</td><td>No</td>
+      <td>DMZ Industrial DMZ</td></tr>
+    </table>
+    <p class="note">References: Section 1.1.1, 1.1.2 (Purdue Level) · Section 4.2 (Criticality Tier) · Section 2.1.1 (SL-T)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → NO</li><li>Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server? → NO</li><li>Does this asset broker or relay data between OT and business systems (patch relay, jump host, historian mirror, reverse proxy)? → YES</li>
+    <li>Safety-relevant / SIS-adjacent? → NO</li>
+    <li>Externally exposed? → YES</li>
+    
+    </ul>
+  
+    <div class="page-break"></div>
+    <h2>Corporate-ERP</h2>
+    <p><strong>Description:</strong> Enterprise ERP, corporate network</p>
+    <p><strong>Make/Model:</strong> SAP S/4HANA &nbsp; <strong>Network Address:</strong> 10.1.20.15 &nbsp; <strong>Owner:</strong> IT</p>
+    <table class="report-table">
+      <tr><th>Purdue Level</th><th>Criticality Tier</th><th>Recommended Zone SL-T</th><th>Safety-Relevant</th><th>Suggested Zone</th></tr>
+      <tr><td>Level 4/5 — Site Business / Enterprise</td><td>Not OT-Tiered</td>
+      <td>N/A</td><td>No</td>
+      <td>ENT Enterprise</td></tr>
+    </table>
+    <p class="note">References: Section 1.1 (Purdue Level) · Section 4.2 (Criticality Tier)</p>
+    <p><strong>Classification rationale:</strong></p>
+    <ul><li>Does this asset directly sense or actuate the physical process? → NO</li><li>Does this asset execute control logic (PLC / RTU / DCS / SIS) against that process I/O? → NO</li><li>Is this asset an HMI, SCADA server or engineering workstation serving a process area? → NO</li><li>Is this asset plant-wide in scope — a historian, MES, OPC server, OT domain controller, or a site-wide engineering / asset-management server? → NO</li><li>Does this asset broker or relay data between OT and business systems (patch relay, jump host, historian mirror, reverse proxy)? → NO</li>
+    
+    
+    
+    </ul>
+  
+
+    <div class="page-break"></div>
+    <h1>Methodology Note</h1>
+    <p>This report was generated by the Sale Fish Marketing and Consulting Purdue Level / Criticality Classifier, digitizing the asset classification logic from the companion OT Cybersecurity Technical Reference document (Section 1.1.2 Purdue-level decision aid, Section 4.2 criticality tiering, Section 2.1.1 Security Level targets). Recommended Security Level Targets are a starting-point recommendation for the zone that contains each asset — final assignment should go through your organization's full IEC 62443-3-2 risk-based zone/conduit assessment process.</p>
+    <p class="note">Classification logic v1.1.0 (2026-11-21)</p>
+  </body></html>
